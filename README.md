@@ -6,9 +6,9 @@ I run [Gold Spike](https://goldspike.us/), where I build software for Texas serv
 
 **[Egress Guard](https://github.com/SulaymanB2024/egress-guard)** blocks ads and trackers in Chrome. Open it on any page to see what it stopped. [Install the extension](https://github.com/SulaymanB2024/egress-guard#install-in-chrome)
 
-**[Field Guide Data](https://github.com/SulaymanB2024/field-guide-data)** brings together rent quotes from ten college towns. You can check whether a price covers one person or the whole apartment and how often it’s due. [Explore the data](https://github.com/SulaymanB2024/field-guide-data#start-here)
+**[Field Guide Data](https://github.com/SulaymanB2024/field-guide-data)** includes 3,291 rent quotes from ten college towns. Check whether a price is per person or per apartment in the [November 2026 snapshot](https://github.com/SulaymanB2024/field-guide-data#start-here).
 
-**[YourTime Review](https://github.com/SulaymanB2024/yourtime-review)** lets you revisit a day on your Mac in 15-minute blocks, fix a project label and record what you finished. [Try a sample day](https://github.com/SulaymanB2024/yourtime-review#try-it-with-sample-data)
+**[YourTime Review](https://github.com/SulaymanB2024/yourtime-review)** lets you correct your Mac activity log and record what you finished, all offline. [Try a sample day](https://github.com/SulaymanB2024/yourtime-review#try-it-with-sample-data)
 
 ## Writing
 
