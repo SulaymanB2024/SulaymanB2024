@@ -1,26 +1,17 @@
 # Sulayman Bowles
 
-I build software and study the businesses behind it. I study finance at UT Austin’s McCombs School of Business (graduating May 2028), work in product and growth at Chegg on Internships.com, and run VOID, a data brokerage.
+I run [Gold Spike](https://goldspike.us/), where I build software for Texas service businesses. At [Chegg](https://sulayman-bowles.dev/work/chegg), I work on internship search and recruiting data. I study finance at UT Austin and I’m joining ServiceNow next.
 
-[sulayman-bowles.dev](https://sulayman-bowles.dev/) · [Work](https://sulayman-bowles.dev/work) · [Writing](https://sulayman-bowles.dev/writing) · [Résumé](https://sulayman-bowles.dev/resume) · [LinkedIn](https://www.linkedin.com/in/sulayman-bowles/)
+## Projects you can try
 
-## Building now
+**[Egress Guard](https://github.com/SulaymanB2024/egress-guard)** blocks ads and trackers in Chrome. Open it on any page to see what it stopped. [Install the extension](https://github.com/SulaymanB2024/egress-guard#install-in-chrome)
 
-- **[Egress Guard](https://github.com/SulaymanB2024/egress-guard)**: an open-source macOS proxy that blocks ad, tracker and malware domains without decrypting HTTPS. Python, MIT license. [How it works](https://sulayman-bowles.dev/work/egress-guard)
-- **Ten campus guides**: college-town guides for students on one shared engine, with hourly rent checks and self-hosted maps. [Case study](https://sulayman-bowles.dev/work/campus-guides)
-- **Activity Watch**: a private, on-device timeline of where my day goes, labeled overnight by local models. [Case study](https://sulayman-bowles.dev/work/activity-watch) · [Review app with a synthetic demo](https://github.com/SulaymanB2024/yourtime-review)
+**[Field Guide Data](https://github.com/SulaymanB2024/field-guide-data)** brings together rent quotes from ten college towns. You can check whether a price covers one person or the whole apartment and how often it’s due. [Explore the data](https://github.com/SulaymanB2024/field-guide-data#start-here)
 
-## Earlier work
-
-- [InternshipDeadlines](https://sulayman-bowles.dev/work/internshipdeadlines): internship search and application planning.
-- [MandateArc](https://sulayman-bowles.dev/work/mandatearc): qualification and brief tools for data owners and buyers.
-- [DropKit](https://github.com/sulaymanbowles-hash/SUI_CalHacks): a Sui Move ticketing prototype from Cal Hacks 12.0.
-- [PayrollPro](https://sulayman-bowles.dev/work/payrollpro): a Solana payroll prototype; 1st place at the OnionDAO Hackathon as team lead.
-
-Three Coinbase challenge wins and 1st place in the Franklin Templeton Research Competition are on the [Work page](https://sulayman-bowles.dev/work#work-awards).
+**[YourTime Review](https://github.com/SulaymanB2024/yourtime-review)** lets you revisit a day on your Mac in 15-minute blocks, fix a project label and record what you finished. [Try a sample day](https://github.com/SulaymanB2024/yourtime-review#try-it-with-sample-data)
 
 ## Writing
 
-Research on valuations, ownership and infrastructure finance, with the data behind each piece: [sulayman-bowles.dev/writing](https://sulayman-bowles.dev/writing). Start with [Who owns Texas toll roads?](https://sulayman-bowles.dev/markets/who-owns-texas-toll-roads)
+I write about money in Texas, from [what H-E-B is worth](https://sulayman-bowles.dev/research/texas/heb-valuation) to [who owns the toll roads](https://sulayman-bowles.dev/markets/who-owns-texas-toll-roads). I also play double bass.
 
-I also play double bass.
+[All work](https://sulayman-bowles.dev/work) · [Writing](https://sulayman-bowles.dev/writing) · [Résumé](https://sulayman-bowles.dev/resume) · [LinkedIn](https://www.linkedin.com/in/sulayman-bowles/)
